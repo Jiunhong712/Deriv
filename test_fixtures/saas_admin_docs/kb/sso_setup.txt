@@ -1,0 +1,7 @@
+Title: Single sign-on configuration
+Section: Identity
+
+Single sign-on can be enabled by adding the identity provider metadata URL in Admin Settings.
+SAML certificates must be valid and not expired.
+After SSO is enabled, users must sign in with the company identity provider.
+Emergency admin access remains available through backup administrator accounts.

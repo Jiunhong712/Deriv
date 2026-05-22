@@ -1,0 +1,52 @@
+[
+  {
+    "query_id": "E1",
+    "question": "Can I return headphones after 20 days if they are unused?",
+    "expected_doc_titles": [
+      "Returns and refund policy"
+    ],
+    "ground_truth_answer_points": [
+      "Items can be returned within 30 days of delivery if they are unused and in original packaging"
+    ]
+  },
+  {
+    "query_id": "E2",
+    "question": "How long does standard delivery take after dispatch?",
+    "expected_doc_titles": [
+      "Shipping timelines and address changes"
+    ],
+    "ground_truth_answer_points": [
+      "Standard delivery takes 3 to 5 business days after dispatch"
+    ]
+  },
+  {
+    "query_id": "E3",
+    "question": "Does the warranty cover accidental liquid damage?",
+    "expected_doc_titles": [
+      "Product warranty coverage"
+    ],
+    "ground_truth_answer_points": [
+      "The warranty does not cover accidental damage, liquid damage, or normal wear and tear"
+    ]
+  },
+  {
+    "query_id": "E4",
+    "question": "How long does account deletion take after identity confirmation?",
+    "expected_doc_titles": [
+      "Account deletion and privacy requests"
+    ],
+    "ground_truth_answer_points": [
+      "Account deletion requests are completed within 14 days after identity confirmation"
+    ]
+  },
+  {
+    "query_id": "E5",
+    "question": "Can the delivery address be changed after dispatch?",
+    "expected_doc_titles": [
+      "Shipping timelines and address changes"
+    ],
+    "ground_truth_answer_points": [
+      "Delivery addresses cannot be changed after an order has been dispatched"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+Title: Data export limits
+Section: Data management
+
+Project data exports include records, comments, and attachment metadata.
+Exports larger than 2 GB are split into multiple download files.
+Export links expire after 7 days.
+Only workspace owners and admins can start a full workspace export.

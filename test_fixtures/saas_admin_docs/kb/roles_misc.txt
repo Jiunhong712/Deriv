@@ -1,0 +1,7 @@
+Title: User roles and permissions
+Section: Administration
+
+Workspace owners can invite users, remove users, and change billing settings.
+Admins can manage users and configure integrations but cannot change billing settings.
+Members can access projects they are assigned to but cannot manage workspace users.
+Read-only users can view project data but cannot edit records.

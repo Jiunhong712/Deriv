@@ -1,0 +1,52 @@
+[
+  {
+    "query_id": "H1",
+    "question": "How many annual leave days do full-time employees receive each year?",
+    "expected_doc_titles": [
+      "Annual leave rules"
+    ],
+    "ground_truth_answer_points": [
+      "Full-time employees receive 20 days of annual leave each calendar year"
+    ]
+  },
+  {
+    "query_id": "H2",
+    "question": "How long do I have to submit an expense claim after purchase?",
+    "expected_doc_titles": [
+      "Expense reimbursement process"
+    ],
+    "ground_truth_answer_points": [
+      "Expense claims must be submitted within 45 days of the purchase date"
+    ]
+  },
+  {
+    "query_id": "H3",
+    "question": "When can a company laptop be replaced?",
+    "expected_doc_titles": [
+      "Laptop and equipment replacement"
+    ],
+    "ground_truth_answer_points": [
+      "Company laptops are eligible for replacement after 3 years of assigned use"
+    ]
+  },
+  {
+    "query_id": "H4",
+    "question": "When are salaries paid each month?",
+    "expected_doc_titles": [
+      "Payroll schedule and corrections"
+    ],
+    "ground_truth_answer_points": [
+      "Salaries are paid on the last business day of each month"
+    ]
+  },
+  {
+    "query_id": "H5",
+    "question": "Do receipts matter for expenses above 25 dollars?",
+    "expected_doc_titles": [
+      "Expense reimbursement process"
+    ],
+    "ground_truth_answer_points": [
+      "Receipts are required for all expenses above 25 dollars"
+    ]
+  }
+]

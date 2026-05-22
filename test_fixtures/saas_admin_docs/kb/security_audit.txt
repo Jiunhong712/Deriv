@@ -1,0 +1,7 @@
+Title: Audit log retention
+Section: Security
+
+Audit logs are retained for 180 days on the standard plan.
+Enterprise customers may request extended audit log retention.
+Audit logs include sign-in events, role changes, integration changes, and export activity.
+Deleted user names may be anonymized in older audit log entries.

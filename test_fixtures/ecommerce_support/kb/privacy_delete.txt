@@ -1,0 +1,7 @@
+Title: Account deletion and privacy requests
+Section: Privacy
+
+Account deletion requests are completed within 14 days after identity confirmation.
+Users may download their order history before deleting the account.
+Some transaction records may be retained where legally required.
+Marketing email preferences can be changed without deleting the account.

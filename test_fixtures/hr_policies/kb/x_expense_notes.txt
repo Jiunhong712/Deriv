@@ -1,0 +1,7 @@
+Title: Expense reimbursement process
+Section: Finance
+
+Expense claims must be submitted within 45 days of the purchase date.
+Receipts are required for all expenses above 25 dollars.
+Approved reimbursements are paid in the next regular payroll cycle.
+Alcohol purchases are not reimbursable under the standard policy.

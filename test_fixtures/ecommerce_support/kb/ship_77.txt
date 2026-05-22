@@ -1,0 +1,7 @@
+Title: Shipping timelines and address changes
+Section: Delivery
+
+Standard delivery takes 3 to 5 business days after dispatch.
+Express delivery takes 1 to 2 business days after dispatch.
+Delivery addresses cannot be changed after an order has been dispatched.
+Carrier delays may add extra time during severe weather or holiday periods.

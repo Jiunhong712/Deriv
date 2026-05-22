@@ -1,0 +1,7 @@
+Title: Product warranty coverage
+Section: Warranty
+
+The product warranty covers manufacturing defects for 12 months from the purchase date.
+The warranty does not cover accidental damage, liquid damage, or normal wear and tear.
+Customers need the order receipt to request warranty service.
+Replacement products inherit the remaining warranty period from the original item.

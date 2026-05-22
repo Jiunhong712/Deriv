@@ -1,0 +1,7 @@
+Title: Subscription cancellation and invoices
+Section: Billing
+
+A subscription can be cancelled from the billing page by a workspace owner.
+Cancellation takes effect at the end of the current billing period.
+Invoices remain available for download after cancellation.
+Refunds are not automatic and must be reviewed by the billing team.
